@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "979851832216",
+    "restype": "watchface",
+    "name": "洛天依",
+    "description": "小而美洛天依主题表盘",
+    "preview": [
+      "media/小而美模板1-2.png",
+      "media/小而美模板2-2.png",
+      "media/小而美模板3-2.png"
+    ],
+    "icon": "media/容器 613@1x.png",
+    "cover": "media/洛天依宣传图.png",
+    "author": [
+      {
+        "name": "Hobjl",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "在爱发电查看更多",
+      "url": "https://afdian.com/item/04062346d5bf11f089f952540025c377?utm_source=copylink&utm_medium=link",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.3",
+      "file_name": "downloads/洛天依-432-完整版.bin",
+      "versionCode": 65539
+    },
+    "xmrw5xring": {
+      "version": "1.0.3",
+      "file_name": "downloads/洛天依-432-完整版.bin",
+      "versionCode": 65539
+    },
+    "xmrw6": {
+      "version": "1.0.3",
+      "file_name": "downloads/洛天依-432-完整版.bin",
+      "versionCode": 65539
+    },
+    "xmb10": {
+      "version": "1.0.5",
+      "file_name": "downloads/洛天依-212-完整版.bin",
+      "versionCode": 65541
+    },
+    "xmb10nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/洛天依-212-完整版.bin",
+      "versionCode": 65541
+    },
+    "xmb10p": {
+      "version": "1.0.4",
+      "file_name": "downloads/洛天依-336-完整版.bin",
+      "versionCode": 65540
+    },
+    "xmb11": {
+      "version": "1.0.5",
+      "file_name": "downloads/洛天依-212-完整版.bin",
+      "versionCode": 65541
+    },
+    "xmb11nfc": {
+      "version": "1.0.5",
+      "file_name": "downloads/洛天依-212-完整版.bin",
+      "versionCode": 65541
+    },
+    "xmb9": {
+      "version": "1.0.6",
+      "file_name": "downloads/洛天依-192-完整版.bin",
+      "versionCode": 65542
+    },
+    "xmb9p": {
+      "version": "1.0.4",
+      "file_name": "downloads/洛天依-336-完整版.bin",
+      "versionCode": 65540
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
